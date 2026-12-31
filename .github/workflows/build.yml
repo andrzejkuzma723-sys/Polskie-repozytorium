@@ -35,7 +35,7 @@ jobs:
       - name: Clean old builds
         run: rm -f "$GITHUB_WORKSPACE"/builds/*.cs3
 
-      - name: Setup JDK 17 for Android SDK
+      - name: Setup JDK 17
         uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -45,12 +45,6 @@ jobs:
         uses: android-actions/setup-android@v3
         with:
           packages: platform-tools
-
-      - name: Setup JDK 11 for Gradle
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: "11"
 
       - name: Build plugins
         run: |
