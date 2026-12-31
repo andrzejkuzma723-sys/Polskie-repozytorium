@@ -67,10 +67,9 @@ subprojects {
     }
 
     dependencies {
-        val apk by configurations
         val implementation by configurations
 
-        apk("com.lagradost:cloudstream3:pre-release")
+        implementation("com.github.recloudstream.cloudstream:library:-SNAPSHOT")
         implementation(kotlin("stdlib"))
         implementation("com.github.Blatzar:NiceHttp:0.3.2")
         implementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.13.1")
