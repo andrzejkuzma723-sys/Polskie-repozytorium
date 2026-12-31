@@ -11,6 +11,7 @@ on:
       - main
     paths-ignore:
       - "*.md"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -42,6 +43,8 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
 
       - name: Setup JDK 11 for Gradle
         uses: actions/setup-java@v4
